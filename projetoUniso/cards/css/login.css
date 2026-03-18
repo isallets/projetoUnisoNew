@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+   background-image: linear-gradient(135deg, #7826c5c7 0%, #543ba5d2 50%);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.login-card {
+    background-color: #dcdcdc46;
+    padding: 40px;
+    border-radius: 50px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 15px 35px rgba(139, 139, 139, 0.2);
+}
+
+.login-card h2 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+    color: #ffffff;
+}
+
+.login-card p {
+    font-size: 1rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    margin-left: 10px;
+    font-size: 0.9rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px 20px;
+    border: 1px #ffffff;
+    background-color: #ffffff50;
+    border-radius: 30px;
+    color: white;
+
+}
+
+
+.login-btn {
+    display: block;
+    width: 100%;
+     background-color: #47328b; 
+    color: white;
+    padding: 16px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+.login-btn:hover {
+    background-color: #4e39947a;
+}
+
+
+.forgot-password {
+    display: block;
+    margin-top: 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+    opacity: 1;
+}

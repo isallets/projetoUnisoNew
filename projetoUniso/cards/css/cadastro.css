@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+background-image: linear-gradient(135deg, #7826c5c7 0%, #543ba5d2 50%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+h2{
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+
+.login-card {
+ background-color: #dcdcdc46;
+  padding: 50px 60px;
+  border-radius: 24px;
+  width: 100%;
+  max-width: 650px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+
+/* Estilização dos Grupos de Input */
+.container-principal > div {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-left: 5px;
+  font-size: 0.9rem;
+  color: #ffffff;
+}
+
+input {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 30px;
+  border: 1px solid #e2e8f0;
+  background-color: #ffffff50;
+  color: #333;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+input:focus {
+  background-color: #ffffff;
+  border-color: #4a6582;
+  box-shadow: 0 0 0 3px rgba(74, 101, 130, 0.1);
+}
+
+.login-card a {
+  display: block;
+  width: 100%;
+   background-color: #47328b; 
+  color: white;
+  padding: 16px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+.login-card a:hover {
+  background-color: #4e39947a;
+}
